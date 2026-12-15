@@ -1,0 +1,43 @@
+
+{
+  "name": "Dark Forest Grass",
+  "description": "A moody midnight forest with deep pine, moss and emerald tones.",
+  "authors": [
+    {
+      "name": "ForestTheme",
+      "id": "000000000000000000"
+    }
+  ],
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": ["#09120B", "#0E1C11"],
+    "BACKGROUND_SECONDARY": ["#0D1A10", "#132617"],
+    "BACKGROUND_SECONDARY_ALT": ["#070E08", "#0A140C"],
+    "BACKGROUND_TERTIARY": ["#050A06", "#08100A"],
+    "BACKGROUND_FLOATING": ["#0F1F13", "#162B1B"],
+    "BACKGROUND_ACCENT": ["#1B3B22", "#234D2C"],
+    "CHAT_BACKGROUND": ["#00000000", "#00000000"],
+    "TEXT_NORMAL": ["#DCECE0", "#E8F5EB"],
+    "TEXT_MUTED": ["#7FA388", "#8EB397"],
+    "TEXT_LINK": ["#52B788", "#65C99A"],
+    "HEADER_PRIMARY": ["#FFFFFF", "#FFFFFF"],
+    "HEADER_SECONDARY": ["#A3C4AC", "#B5D4BD"],
+    "INTERACTIVE_NORMAL": ["#95B89E", "#A7C9B0"],
+    "INTERACTIVE_HOVER": ["#D8F3DC", "#E6FAEA"],
+    "INTERACTIVE_ACTIVE": ["#FFFFFF", "#FFFFFF"],
+    "INTERACTIVE_MUTED": ["#3D5944", "#4A6B52"],
+    "CHANNEL_ICON": ["#6B9476", "#7CA687"],
+    "CHANNELS_DEFAULT": ["#8AA892", "#9BB8A3"]
+  },
+  "rawColors": {
+    "BRAND_500": "#2D6A4F",
+    "BRAND_560": "#24553F",
+    "BRAND_600": "#1B4332",
+    "GREEN_360": "#52B788"
+  },
+  "background": {
+    "url": "https://images.unsplash.com/photo-1448375240586-882707db888b",
+    "blur": 1,
+    "alpha": 0.78
+  },
+  "spec": 2
+}
